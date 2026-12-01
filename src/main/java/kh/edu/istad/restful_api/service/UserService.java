@@ -15,6 +15,6 @@ public interface UserService {
 
 
     UserDto addNew(UserAddDto userAddDto);
-    List<UserDto> getAll(String keyword);
+    List<UserDto> getAll();
 
 }

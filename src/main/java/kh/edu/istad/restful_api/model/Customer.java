@@ -22,5 +22,7 @@ public class Customer {
       private String phone_Number;
        @Column(nullable = false)
     private Boolean status;
+       @OneToOne
+    private User user;
 
 }

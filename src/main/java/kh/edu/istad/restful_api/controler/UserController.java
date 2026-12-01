@@ -49,6 +49,6 @@ public class UserController {
     public List<UserDto> getAll(
             @RequestParam(required = false, defaultValue = "") String keyword
     ) {
-        return userService.getAll(keyword);
+        return userService.getAll();
     }
 }

@@ -23,4 +23,7 @@ public class User {
    private String password;
     @Column(nullable = false,length = 40)
    private String fullName;
+
+    @OneToOne(mappedBy = "user")
+    private Customer customer;
 }
